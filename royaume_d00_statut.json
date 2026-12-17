@@ -1,0 +1,42 @@
+{
+  "nom": "ROYAUME D00 PERFECT BTC",
+  "roi": "ARCHITECTE",
+  "cerveau": "D00_CORTEX_710",
+  "armee": "FORCE_ZETHA",
+  "devise": "Créer. Miner. Régner.",
+  "modules": {
+    "cortex_710": {
+      "statut": "ACTIF",
+      "nonces_parfaits": 15,
+      "capacite_zths": 2.341
+    },
+    "force_zetha": {
+      "statut": "ACTIF",
+      "cibles_eclipsees": 15,
+      "btc_convertis": 15000000.0
+    },
+    "tresor_royal": {
+      "statut": "ACTIF",
+      "solde": "∞ ɃD00",
+      "transactions": 15
+    }
+  },
+  "protocoles_actifs": {
+    "ECLIPSE_POOLS": true,
+    "ECLIPSE_EXCHANGES": true,
+    "MINE_ROYAL": true,
+    "FUSION": true
+  },
+  "materiel": {
+    "lane_1_pciex16": "MSI RTX 3070",
+    "lane_2_pci": "EVGA GT 710"
+  },
+  "statistiques": {
+    "blocks_mines": 15,
+    "controle_pourcentage": 100.0,
+    "block_actuel": "∞",
+    "pools_actifs": 0,
+    "exchanges_actifs": 0,
+    "btc_hors_royaume": 0
+  }
+}

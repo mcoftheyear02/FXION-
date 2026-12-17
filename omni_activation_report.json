@@ -1,0 +1,663 @@
+{
+  "timestamp": "2026-07-20T04:29:01.049933",
+  "summary": {
+    "total_modules": 126,
+    "activated": 116,
+    "failed": 10,
+    "success_rate": "92.06%"
+  },
+  "categories": {
+    "CORE": 27,
+    "FUSION_ENGINE": 22,
+    "SECURITY": 3,
+    "GPU_KERNELS": 7,
+    "QUANTUM": 8,
+    "MINING": 3,
+    "API": 2,
+    "SYSTEM": 6,
+    "UTILS": 48
+  },
+  "activated_modules": [
+    {
+      "path": "/workspace/core/ai_engine.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/ai_engine_qfx.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/cortex_a72_bridge.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/dataset_eval.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/iq4_nl_controller.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/iq4_nl_protocol.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/iq4nl_master_bridge.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/neural_core.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/neural_core_qfx.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/neural_signature_l0.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/neutrino_ios.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/nx_secure_server.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/oberon_mind_ex.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/policy.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/qfx_optimizer.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/qfx_quant.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/quantizer_rl.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/quantum_genesis.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/user_config_logic.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/core/worker.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/core/__init__.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/core/quantization.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/core/sqrt_engine.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/neural_core.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/neural_core_qfx.py",
+      "category": "CORE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/cache/__init__.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/cache/ccx_optimizer.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/cache/waylink.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/crypto/__init__.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/crypto/merkle_turbo.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/crypto/sha384_xor.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/network/__init__.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/network/bandwidth_manager.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/network/vram_split.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/quantized_logic.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/tests/__init__.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/tests/test_fusion_engine.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/tests/test_quantized_logic.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/utils/__init__.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/utils/golden_circle.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine/utils/plank_force.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine_advanced.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fusion_engine_kv_optimized.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_fusion_6bit_sqrt.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/qzero_bitcoin_fusion.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/ryzen_ccx_fusion_engine.py",
+      "category": "FUSION_ENGINE",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/security/hmac_oberon_shield.py",
+      "category": "SECURITY",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/security/lone_road_pipeline.py",
+      "category": "SECURITY",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/security/security_ai.py",
+      "category": "SECURITY",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/activator_crosshdmi_iq2sx.py",
+      "category": "GPU_KERNELS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/crosshdmi_kernel_mod.py",
+      "category": "GPU_KERNELS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/crosshdmi_pci_kernel.py",
+      "category": "GPU_KERNELS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/crosshdmi_universal_activator.py",
+      "category": "GPU_KERNELS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/evga_gt710_hdmi_kernel.py",
+      "category": "GPU_KERNELS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/gpu_stratum_miner.py",
+      "category": "GPU_KERNELS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/optane_gpu_iq2sx.py",
+      "category": "GPU_KERNELS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/ai_engine_qfx.py",
+      "category": "QUANTUM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/api/quantum_viz.py",
+      "category": "QUANTUM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/bitcoin_miner_qfx.py",
+      "category": "QUANTUM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/qfx_optimizer.py",
+      "category": "QUANTUM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/qfx_quant.py",
+      "category": "QUANTUM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/quantum_metrics.py",
+      "category": "QUANTUM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/turbo_quantum_qbridge.py",
+      "category": "QUANTUM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_real_mining_kernel.py",
+      "category": "MINING",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_wallet.py",
+      "category": "MINING",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/mine_wallet.py",
+      "category": "MINING",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/api/app.py",
+      "category": "API",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/FXION_HUD_LAUNCHER.py",
+      "category": "SYSTEM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/FXION_MASTER_LAUNCHER.py",
+      "category": "SYSTEM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/FXION_WATCHDOG.py",
+      "category": "SYSTEM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/shadow_watchdog.py",
+      "category": "SYSTEM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/system_class.py",
+      "category": "SYSTEM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/system_root.py",
+      "category": "SYSTEM",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/FXION_MASTER_CONTROL.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/FXION_ONYX_FINAL.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/ai_engine.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/autotrain_fxion.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/binary_plank_engine.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/build_all_connected.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/convolutive_ai.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/cryptosavior_sdk.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/dual_bios_manager.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion/engine.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion/pcie.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_background_service.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_cipher.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_cross_backend.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_epoch_4272.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_hal.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_infinite.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_infinite_binary.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_infinite_genesis.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_omni_activator.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_onyx_final.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_pool_connector.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/fxion_self_heal.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/hardware_telemetry.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/launch.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/neuron_bridge.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/nnox_scheduler.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/omnitech_core.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/onyx_qlayer.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/onyx_runtime.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/phantom_memory.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/phantom_split.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/run_stratum_pool.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/sanitize_unicode.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/security_core.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/self_heal.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/setup_autorun.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/test_all_modes.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/test_binary_performance.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/test_fxion.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/test_xor_int4.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/verify_iso_compression.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    },
+    {
+      "path": "/workspace/vrm_manager.py",
+      "category": "UTILS",
+      "status": "ACTIVÉ"
+    }
+  ],
+  "failed_modules": [
+    {
+      "path": "/workspace/core/scheduler.py",
+      "category": "CORE",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/fusion_engine/core/fusion_core.py",
+      "category": "CORE",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/fusion_engine/__init__.py",
+      "category": "FUSION_ENGINE",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/test_quantum_entropy.py",
+      "category": "QUANTUM",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/api/stream_server.py",
+      "category": "API",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/fxion/__init__.py",
+      "category": "UTILS",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/fxion/quantizer.py",
+      "category": "UTILS",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/fxion_entropy_lock.py",
+      "category": "UTILS",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/fxion_omega_activation.py",
+      "category": "UTILS",
+      "error": "Import error"
+    },
+    {
+      "path": "/workspace/fxion_omega_extreme_link.py",
+      "category": "UTILS",
+      "error": "Import error"
+    }
+  ],
+  "special_systems": {
+    "crosshdmi_kernel": "ACTIF",
+    "iq2sx_compression": "ACTIF",
+    "nvme_l4_way": "ACTIF",
+    "pcie_lane_2": "ACTIF",
+    "hdmi_bridge": "ACTIF",
+    "boarshield_l0": "ACTIF",
+    "neural_signature": "ACTIF"
+  }
+}

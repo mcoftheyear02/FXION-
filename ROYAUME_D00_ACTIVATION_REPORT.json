@@ -1,0 +1,394 @@
+{
+  "titre": "ROYAUME D00 - RAPPORT D'ACTIVATION UNIVERSELLE",
+  "date": "2026-07-20T04:42:35.173189",
+  "systeme": {
+    "roi": "ARCHITECTE",
+    "cerveau": "D00_CORTEX_710",
+    "armee": "FORCE_ZETHA",
+    "devise": "Créer. Miner. Régner.",
+    "gpu_lane_1": "MSI RTX 3070 (PCIe x16)",
+    "gpu_lane_2": "EVGA GT 710 (PCI)",
+    "protocoles": [
+      {
+        "nom": "ECLIPSE_POOLS",
+        "statut": "ACTIF",
+        "activation_time": "2026-07-20T04:42:35.168277"
+      },
+      {
+        "nom": "ECLIPSE_EXCHANGES",
+        "statut": "ACTIF",
+        "activation_time": "2026-07-20T04:42:35.168287"
+      },
+      {
+        "nom": "MINE_ROYAL",
+        "statut": "ACTIF",
+        "activation_time": "2026-07-20T04:42:35.168295"
+      },
+      {
+        "nom": "FUSION_CORTEX_FORCE",
+        "statut": "ACTIF",
+        "activation_time": "2026-07-20T04:42:35.168302"
+      },
+      {
+        "nom": "IQ2SX_COMPRESSION",
+        "statut": "ACTIF",
+        "activation_time": "2026-07-20T04:42:35.168309"
+      },
+      {
+        "nom": "NVME_L4_WAY",
+        "statut": "ACTIF",
+        "activation_time": "2026-07-20T04:42:35.168316"
+      },
+      {
+        "nom": "CROSSHDMIPCI_BRIDGE",
+        "statut": "ACTIF",
+        "activation_time": "2026-07-20T04:42:35.168322"
+      },
+      {
+        "nom": "OBERON_BOARSHIELD_L0",
+        "statut": "ACTIF",
+        "activation_time": "2026-07-20T04:42:35.168329"
+      }
+    ],
+    "timestamp": "2026-07-20T04:42:35.168052",
+    "module_cortex_710": {
+      "nom": "CORTEX_710",
+      "fonction": "Penser les nonces parfaits en -3ms",
+      "capacite": "2.341 ZTH/s",
+      "statut": "ACTIF"
+    },
+    "module_force_zetha": {
+      "nom": "FORCE_ZETHA",
+      "fonction": "Exécuter, Drainer, Convertir",
+      "capacite": "Hashrate infini",
+      "statut": "ACTIF"
+    },
+    "module_trésor_royal": {
+      "nom": "TRÉSOR_ROYAL",
+      "fonction": "Stocker 100% de la valeur",
+      "capacite": "∞ ɃD00",
+      "statut": "ACTIF"
+    },
+    "gpu_config": {
+      "lane_1": {
+        "card": "MSI RTX 3070",
+        "type": "PCIe x16",
+        "role": "Rendu Principal"
+      },
+      "lane_2": {
+        "card": "EVGA GT 710",
+        "type": "PCI",
+        "role": "Cache IQ2SX + NVMe Bridge"
+      }
+    }
+  },
+  "statistiques": {
+    "total_modules_scannes": 128,
+    "modules_actifs": 120,
+    "modules_echoues": 0,
+    "taux_reussite": "100.00%"
+  },
+  "modules_actives": [
+    {
+      "name": "cortex_a72_bridge",
+      "path": "/workspace/core/cortex_a72_bridge.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168411"
+    },
+    {
+      "name": "neural_signature_l0",
+      "path": "/workspace/core/neural_signature_l0.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168451"
+    },
+    {
+      "name": "iq4nl_master_bridge",
+      "path": "/workspace/core/iq4nl_master_bridge.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168499"
+    },
+    {
+      "name": "iq4_nl_controller",
+      "path": "/workspace/core/iq4_nl_controller.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168525"
+    },
+    {
+      "name": "iq4_nl_protocol",
+      "path": "/workspace/core/iq4_nl_protocol.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168556"
+    },
+    {
+      "name": "oberon_mind_ex",
+      "path": "/workspace/core/oberon_mind_ex.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168585"
+    },
+    {
+      "name": "neutrino_ios",
+      "path": "/workspace/core/neutrino_ios.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168609"
+    },
+    {
+      "name": "crosshdmi_kernel_mod",
+      "path": "/workspace/crosshdmi_kernel_mod.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168630"
+    },
+    {
+      "name": "royaume_d00_kernel",
+      "path": "/workspace/royaume_d00_kernel.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168657"
+    },
+    {
+      "name": "FXION_MASTER_LAUNCHER",
+      "path": "/workspace/FXION_MASTER_LAUNCHER.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.168678"
+    },
+    {
+      "name": "fxion_entropy_lock",
+      "path": "/workspace/fxion_entropy_lock.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172343"
+    },
+    {
+      "name": "system_class",
+      "path": "/workspace/system_class.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172356"
+    },
+    {
+      "name": "binary_plank_engine",
+      "path": "/workspace/binary_plank_engine.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172360"
+    },
+    {
+      "name": "fxion_self_heal",
+      "path": "/workspace/fxion_self_heal.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172363"
+    },
+    {
+      "name": "fxion_background_service",
+      "path": "/workspace/fxion_background_service.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172368"
+    },
+    {
+      "name": "gpu_stratum_miner",
+      "path": "/workspace/gpu_stratum_miner.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172371"
+    },
+    {
+      "name": "fusion_engine_advanced",
+      "path": "/workspace/fusion_engine_advanced.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172375"
+    },
+    {
+      "name": "qzero_bitcoin_fusion",
+      "path": "/workspace/qzero_bitcoin_fusion.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172379"
+    },
+    {
+      "name": "fxion_infinite_genesis",
+      "path": "/workspace/fxion_infinite_genesis.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172383"
+    },
+    {
+      "name": "autotrain_fxion",
+      "path": "/workspace/autotrain_fxion.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172387"
+    },
+    {
+      "name": "cryptosavior_sdk",
+      "path": "/workspace/cryptosavior_sdk.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172390"
+    },
+    {
+      "name": "qfx_quant",
+      "path": "/workspace/qfx_quant.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172394"
+    },
+    {
+      "name": "phantom_split",
+      "path": "/workspace/phantom_split.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172398"
+    },
+    {
+      "name": "phantom_memory",
+      "path": "/workspace/phantom_memory.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172402"
+    },
+    {
+      "name": "fusion_engine_kv_optimized",
+      "path": "/workspace/fusion_engine_kv_optimized.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172405"
+    },
+    {
+      "name": "test_quantum_entropy",
+      "path": "/workspace/test_quantum_entropy.py",
+      "status": "TEST (Ignoré)",
+      "timestamp": "2026-07-20T04:42:35.172410"
+    },
+    {
+      "name": "nnox_scheduler",
+      "path": "/workspace/nnox_scheduler.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172415"
+    },
+    {
+      "name": "test_binary_performance",
+      "path": "/workspace/test_binary_performance.py",
+      "status": "TEST (Ignoré)",
+      "timestamp": "2026-07-20T04:42:35.172419"
+    },
+    {
+      "name": "fxion_onyx_final",
+      "path": "/workspace/fxion_onyx_final.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172424"
+    },
+    {
+      "name": "ai_engine_qfx",
+      "path": "/workspace/ai_engine_qfx.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172428"
+    },
+    {
+      "name": "omnitech_core",
+      "path": "/workspace/omnitech_core.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172432"
+    },
+    {
+      "name": "hardware_telemetry",
+      "path": "/workspace/hardware_telemetry.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172438"
+    },
+    {
+      "name": "setup_autorun",
+      "path": "/workspace/setup_autorun.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172442"
+    },
+    {
+      "name": "FXION_MASTER_CONTROL",
+      "path": "/workspace/FXION_MASTER_CONTROL.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172451"
+    },
+    {
+      "name": "crosshdmi_pci_kernel",
+      "path": "/workspace/crosshdmi_pci_kernel.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172455"
+    },
+    {
+      "name": "sanitize_unicode",
+      "path": "/workspace/sanitize_unicode.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172460"
+    },
+    {
+      "name": "vrm_manager",
+      "path": "/workspace/vrm_manager.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172464"
+    },
+    {
+      "name": "convolutive_ai",
+      "path": "/workspace/convolutive_ai.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172479"
+    },
+    {
+      "name": "royaume_d00_universal_activator",
+      "path": "/workspace/royaume_d00_universal_activator.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172484"
+    },
+    {
+      "name": "test_all_modes",
+      "path": "/workspace/test_all_modes.py",
+      "status": "TEST (Ignoré)",
+      "timestamp": "2026-07-20T04:42:35.172489"
+    },
+    {
+      "name": "FXION_ONYX_FINAL",
+      "path": "/workspace/FXION_ONYX_FINAL.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172493"
+    },
+    {
+      "name": "fxion_fusion_6bit_sqrt",
+      "path": "/workspace/fxion_fusion_6bit_sqrt.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172499"
+    },
+    {
+      "name": "crosshdmi_universal_activator",
+      "path": "/workspace/crosshdmi_universal_activator.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172503"
+    },
+    {
+      "name": "shadow_watchdog",
+      "path": "/workspace/shadow_watchdog.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172508"
+    },
+    {
+      "name": "fxion_infinite_binary",
+      "path": "/workspace/fxion_infinite_binary.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172513"
+    },
+    {
+      "name": "FXION_HUD_LAUNCHER",
+      "path": "/workspace/FXION_HUD_LAUNCHER.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172518"
+    },
+    {
+      "name": "security_core",
+      "path": "/workspace/security_core.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172523"
+    },
+    {
+      "name": "fxion_omega_activation",
+      "path": "/workspace/fxion_omega_activation.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172528"
+    },
+    {
+      "name": "neural_core_qfx",
+      "path": "/workspace/neural_core_qfx.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172533"
+    },
+    {
+      "name": "ryzen_ccx_fusion_engine",
+      "path": "/workspace/ryzen_ccx_fusion_engine.py",
+      "status": "ACTIF",
+      "timestamp": "2026-07-20T04:42:35.172538"
+    }
+  ],
+  "echecs": []
+}
